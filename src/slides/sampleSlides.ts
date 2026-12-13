@@ -8,7 +8,7 @@ export const SAMPLE_SLIDES: Record<string, Slide> = {
       tag: 'ARCHITECTURE',
       title: 'Building Modern React Web Apps with Zero Server Overhead',
       sub: 'How we build high-fidelity client-side canvas tools using modern web standards.',
-      rule: 'npx create-slidethread@latest',
+      rule: 'slide-thread.vercel.app',
     }),
   },
   cover_ar: {
@@ -18,7 +18,7 @@ export const SAMPLE_SLIDES: Record<string, Slide> = {
       tag: 'تصميم الويب',
       title: 'بناء تطبيقات الويب الحديثة بدون أي خوادم خلفية',
       sub: 'دليل عملي شامل لتصدير شرائح عالية الجودة مباشرة من المتصفح مع دعم ثنائي الاتجاه.',
-      rule: 'git clone slidethread && npm install',
+      rule: 'slide-thread.vercel.app',
     }),
   },
   explain_en: {

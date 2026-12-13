@@ -24,7 +24,7 @@ export function getDemoProjectEn(): Project {
           tag: 'ARCHITECTURE',
           title: 'Building High-Fidelity Web Apps with Zero Server Overhead',
           sub: 'How pure client-side tools achieve 60fps rendering and seamless export in modern browsers.',
-          rule: 'npx create-slidethread@latest',
+          rule: 'slide-thread.vercel.app',
         }),
       },
       {
@@ -127,7 +127,7 @@ export function getDemoProjectAr(): Project {
           tag: 'هندسة الواجهات',
           title: 'بناء تطبيقات الويب الحديثة بدون أي خوادم خلفية',
           sub: 'دليل شامل لتصدير شرائح عالية الجودة مباشرة من المتصفح مع دعم ثنائي الاتجاه.',
-          rule: 'git clone slidethread && npm install',
+          rule: 'slide-thread.vercel.app',
         }),
       },
       {

@@ -48,7 +48,7 @@ export function createDefaultSlide(type: SlideType = 'cover', index = 0): Slide 
           tag: 'ARCHITECTURE',
           title: 'My Carousel Title',
           sub: 'A clear and compelling subtitle that hooks your readers.',
-          rule: 'npx create-slidethread@latest',
+          rule: 'slide-thread.vercel.app',
         }),
       };
     case 'explain':

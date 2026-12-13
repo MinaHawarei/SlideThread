@@ -63,7 +63,7 @@ describe('Slide Components (Spec §5.2, §6)', () => {
       );
       expect(screen.getByText('ARCHITECTURE')).toBeTruthy();
       expect(screen.getByText(/Building Modern React Web Apps/)).toBeTruthy();
-      expect(screen.getByText(/npx create-slidethread/)).toBeTruthy();
+      expect(screen.getByText(/slide-thread\.vercel\.app/)).toBeTruthy();
     });
   });
 

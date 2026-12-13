@@ -168,7 +168,7 @@ export const SlideInspector: React.FC = () => {
                 type="text"
                 value={fields.rule || ''}
                 onChange={(e) => handleFieldChange('rule', e.target.value)}
-                placeholder="npx create-slidethread@latest"
+                placeholder="A command, link, or key line"
                 className="w-full py-2 px-3 rounded-lg font-mono border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-xs focus:ring-2 focus:ring-cyan-500 focus:outline-none"
               />
             </div>

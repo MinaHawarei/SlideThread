@@ -12,6 +12,16 @@
 
 ---
 
+## 🖥️ Live demo
+
+**[slide-thread.vercel.app](https://slide-thread.vercel.app)** opens in the browser with no account and nothing to install. The demo gallery ships a 9-slide English deck and a 9-slide Arabic RTL deck that you can edit and export right away.
+
+| English demo (LTR) | Arabic demo (RTL) |
+| --- | --- |
+| ![English demo carousel open in the SlideThread editor](docs/screenshots/demo-en-editor.png) | ![Arabic RTL demo carousel open in the SlideThread editor](docs/screenshots/demo-ar-editor.png) |
+
+---
+
 ## 🌟 Overview
 
 **SlideThread** is a client-side visual design studio created for founders, creators, developers, and educators to design publication-grade social slide decks, multi-slide carousels, and stories for LinkedIn, Instagram, Facebook, and X.
@@ -36,8 +46,8 @@
 ### Installation & Development
 ```bash
 # Clone the repository
-git clone https://github.com/mina/slidethread.git
-cd slidethread
+git clone https://github.com/MinaHawarei/SlideThread.git
+cd SlideThread
 
 # Install dependencies
 npm install
